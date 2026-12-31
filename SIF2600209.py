@@ -40,6 +40,8 @@ def check_attendance():
             break
         print("Classes attended cannot be more than total classes held.")
 
+    student_course = input("Enter student’s course :")
+
     attendance_percentage = attended_classes / total_classes * 100
 
     if attendance_percentage >= MINIMUM_PERCENTAGE:
